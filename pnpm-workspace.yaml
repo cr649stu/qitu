@@ -1,0 +1,6 @@
+allowBuilds:
+  electron: false
+  electron-winstaller: false
+  esbuild: false
+verifyDepsBeforeRun: false
+nodeLinker: hoisted

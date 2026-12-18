@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.16.1",
+  "generatedAt": "2026-12-18T13:59:50.360Z",
+  "verifiedAt": "2026-12-12",
+  "files": {
+    "qitu-data.json": {
+      "size": 11247350,
+      "sha256": "561b690cc356f003915dddbdd7e500d5021750fb4fa2dea183fa9867cf1d7b2b"
+    },
+    "kb-index.json": {
+      "size": 5230928,
+      "sha256": "4986ea2303ec6a61fcc073d704e59afeb83b2511ca9b9e82979b61775d0a1389"
+    }
+  }
+}
