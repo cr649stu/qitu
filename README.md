@@ -1,5 +1,7 @@
 # 启途 · QiTu
 
+GitHub 仓库：https://github.com/cr649stu/qitu
+
 > 把选择，变成路径。  
 > 面向武汉理工大学学生的保研情报库与大学生涯规划桌面应用。
 
