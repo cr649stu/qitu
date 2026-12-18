@@ -1,0 +1,129 @@
+.freshness-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--muted-deep);
+  background: rgba(255, 253, 248, 0.72);
+  white-space: nowrap;
+}
+
+.freshness-badge.is-current {
+  color: #2e644c;
+  border-color: rgba(46, 100, 76, 0.22);
+  background: rgba(70, 132, 100, 0.08);
+}
+
+.freshness-badge.is-review-due {
+  color: #8a5d12;
+  border-color: rgba(138, 93, 18, 0.25);
+  background: rgba(200, 169, 106, 0.16);
+}
+
+.freshness-badge.is-historical,
+.freshness-badge.is-upcoming {
+  color: #6d6255;
+  border-color: rgba(109, 98, 85, 0.22);
+  background: rgba(109, 98, 85, 0.08);
+}
+
+.freshness-badge.is-unknown {
+  color: var(--danger);
+  border-color: rgba(167, 71, 59, 0.22);
+  background: var(--danger-soft);
+}
+
+.data-release-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  padding: 9px 13px;
+  margin: 0 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--muted-deep);
+  background: rgba(255, 253, 248, 0.62);
+  font-size: 12px;
+}
+
+.data-release-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.data-release-main small {
+  padding: 1px 6px;
+  border-radius: 999px;
+  color: var(--muted-deep);
+  font-size: 10px;
+  font-weight: 400;
+  background: rgba(27, 42, 35, 0.06);
+}
+
+.data-release-banner strong,
+.data-release-fallback {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #8a5d12;
+  font-weight: 600;
+}
+
+.data-release-banner.is-warning {
+  border-color: rgba(138, 93, 18, 0.25);
+  background: rgba(243, 234, 214, 0.6);
+}
+
+.data-release-fallback {
+  color: var(--danger);
+}
+
+.topbar-data {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted-deep);
+  background: rgba(255, 253, 248, 0.58);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.topbar-data:hover {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+.topbar-data.has-warning {
+  color: #8a5d12;
+  border-color: rgba(138, 93, 18, 0.3);
+}
+
+.about-data-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.about-data-actions > span {
+  color: var(--muted-deep);
+  font-size: 12px;
+}
+
+@media (max-width: 1180px) {
+  .topbar-data {
+    display: none;
+  }
+}

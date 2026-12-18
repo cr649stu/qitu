@@ -1,0 +1,2462 @@
+/* =========================================================
+   武汉理工大学 · 保研情报库
+   ========================================================= */
+
+.wut-page {
+  padding-top: 0;
+}
+
+.wut-page-loading,
+.wut-fatal {
+  display: flex;
+  min-height: 60vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+.wut-page-loading svg {
+  color: var(--gold-deep);
+}
+
+.wut-fatal svg {
+  color: var(--gold-deep);
+}
+
+.wut-fatal h1 {
+  margin-top: 6px;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.wut-fatal p {
+  max-width: 440px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.wut-fatal .btn {
+  margin-top: 8px;
+}
+
+/* ---------- Hero ---------- */
+
+.wut-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 38px;
+  overflow: hidden;
+  padding: 35px 37px 32px;
+  border-radius: 23px;
+  color: #f4edde;
+  background:
+    radial-gradient(640px 380px at 10% -5%, rgba(200, 169, 106, 0.17), transparent 65%),
+    linear-gradient(145deg, #183429 0%, #0e2119 100%);
+  box-shadow: 0 22px 48px rgba(14, 30, 22, 0.16);
+}
+
+.wut-hero::after {
+  content: '';
+  position: absolute;
+  right: 18%;
+  bottom: -260px;
+  width: 470px;
+  height: 470px;
+  border: 1px solid rgba(200, 169, 106, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.wut-hero-orbit {
+  position: absolute;
+  border: 1px solid rgba(200, 169, 106, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.wut-hero-orbit.one {
+  top: -160px;
+  right: 150px;
+  width: 440px;
+  height: 440px;
+}
+
+.wut-hero-orbit.two {
+  top: -100px;
+  right: 210px;
+  width: 320px;
+  height: 320px;
+}
+
+.wut-hero-copy {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.wut-hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(200, 169, 106, 0.72);
+  font-size: 7.5px;
+  font-weight: 500;
+  letter-spacing: 0.17em;
+}
+
+.wut-hero-kicker i {
+  width: 18px;
+  height: 1px;
+  background: rgba(200, 169, 106, 0.4);
+}
+
+.wut-hero h1 {
+  margin-top: 14px;
+  font-family: var(--serif);
+  font-size: clamp(36px, 3.7vw, 46px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.035em;
+}
+
+.wut-hero h1 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.wut-hero-copy > p {
+  max-width: 620px;
+  margin-top: 14px;
+  color: rgba(244, 237, 222, 0.46);
+  font-size: 10.5px;
+  line-height: 1.9;
+}
+
+.wut-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.wut-hero .btn-primary {
+  color: var(--forest);
+  background: var(--gold);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.wut-hero .btn-primary:hover {
+  background: #d6b97e;
+}
+
+.btn-ghost.on-dark {
+  border-color: rgba(244, 237, 222, 0.18);
+  color: rgba(244, 237, 222, 0.72);
+}
+
+.btn-ghost.on-dark:hover {
+  border-color: rgba(200, 169, 106, 0.35);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.wut-hero-stats {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-self: center;
+  overflow: hidden;
+  border: 1px solid rgba(244, 237, 222, 0.11);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.wut-hero-stats > div {
+  padding: 15px 16px;
+  border-right: 1px solid rgba(244, 237, 222, 0.08);
+  border-bottom: 1px solid rgba(244, 237, 222, 0.08);
+}
+
+.wut-hero-stats > div:nth-child(2n) {
+  border-right: none;
+}
+
+.wut-hero-stats > div:nth-child(n + 3) {
+  border-bottom: none;
+}
+
+.wut-hero-stats strong {
+  display: block;
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.wut-hero-stats span {
+  display: block;
+  margin-top: 2px;
+  color: rgba(244, 237, 222, 0.4);
+  font-size: 8px;
+}
+
+.wut-hero-stats p {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 13px;
+  border-top: 1px solid rgba(244, 237, 222, 0.08);
+  color: rgba(244, 237, 222, 0.3);
+  font-size: 7.5px;
+}
+
+.wut-hero-stats p svg {
+  color: rgba(200, 169, 106, 0.65);
+}
+
+.wut-hero-stats small {
+  grid-column: 1 / -1;
+  padding: 0 13px 10px;
+  color: rgba(244, 237, 222, 0.25);
+  font-size: 7.5px;
+}
+
+/* ---------- Tabs ---------- */
+
+.wut-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 17px 0 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.wut-tabs button {
+  position: relative;
+  display: flex;
+  height: 44px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 14px;
+  border: none;
+  color: var(--muted);
+  background: none;
+  font-size: 10px;
+  transition: color 0.16s ease;
+}
+
+.wut-tabs button svg {
+  opacity: 0.7;
+}
+
+.wut-tabs button::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  bottom: -1px;
+  left: 10px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--gold-deep);
+  opacity: 0;
+  transform: scaleX(0.5);
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease;
+}
+
+.wut-tabs button:hover {
+  color: var(--ink-soft);
+}
+
+.wut-tabs button.active {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.wut-tabs button.active svg {
+  color: var(--gold-deep);
+  opacity: 1;
+}
+
+.wut-tabs button.active::after {
+  opacity: 1;
+  transform: none;
+}
+
+.wut-tabs-context {
+  margin-left: auto;
+  color: rgba(123, 131, 125, 0.55);
+  font-size: 8px;
+}
+
+.wut-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 13px 0 18px;
+  padding: 9px 12px;
+  border: 1px solid rgba(200, 169, 106, 0.16);
+  border-radius: 8px;
+  color: var(--muted-deep);
+  background: rgba(243, 234, 214, 0.3);
+}
+
+.wut-disclaimer svg {
+  flex: none;
+  margin-top: 1px;
+  color: var(--gold-deep);
+}
+
+.wut-disclaimer p {
+  font-size: 8.5px;
+  line-height: 1.65;
+}
+
+/* ---------- Common cards ---------- */
+
+.wut-rule-card,
+.wut-data-card,
+.wut-policy-card,
+.wut-scoring-card,
+.wut-legend-card,
+.wut-profile-card,
+.wut-ai-card {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.wut-rule-card,
+.wut-data-card,
+.wut-policy-card,
+.wut-scoring-card {
+  padding: 22px 23px;
+}
+
+.wut-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.wut-card-heading h2 {
+  margin-top: 4px;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.wut-source-badge {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  padding: 3px 7px;
+  border-radius: 99px;
+  font-size: 7.5px;
+  white-space: nowrap;
+}
+
+.wut-source-badge.is-official {
+  color: #3f6a51;
+  background: rgba(76, 121, 91, 0.1);
+}
+
+.wut-source-badge.is-derived-official {
+  color: #806430;
+  background: rgba(200, 169, 106, 0.15);
+}
+
+.wut-source-badge.is-unofficial-sample {
+  color: #8f6542;
+  background: rgba(178, 106, 46, 0.1);
+}
+
+.wut-derived-badge,
+.wut-unofficial-badge,
+.wut-unknown {
+  display: inline-flex;
+  flex: none;
+  padding: 3px 7px;
+  border-radius: 99px;
+  font-size: 7.5px;
+  white-space: nowrap;
+}
+
+.wut-derived-badge {
+  color: #806430;
+  background: rgba(200, 169, 106, 0.15);
+}
+
+.wut-unofficial-badge {
+  color: #9a5d2e;
+  background: rgba(178, 106, 46, 0.11);
+}
+
+.wut-unknown {
+  color: var(--muted);
+  background: rgba(27, 42, 35, 0.05);
+}
+
+.wut-text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0;
+  border: none;
+  color: var(--gold-deep);
+  background: none;
+  font-size: 8.5px;
+  white-space: nowrap;
+}
+
+.wut-text-button:hover {
+  color: var(--ink);
+}
+
+.wut-source-link {
+  display: inline-flex;
+  max-width: 100%;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: none;
+  color: var(--muted);
+  background: none;
+  font-size: 8px;
+  text-align: left;
+}
+
+.wut-source-link:hover {
+  color: var(--ink);
+}
+
+.wut-source-link span:not(.wut-source-badge) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wut-source-link em {
+  flex: none;
+  color: rgba(123, 131, 125, 0.6);
+  font-style: normal;
+}
+
+.wut-source-link svg {
+  flex: none;
+  opacity: 0.6;
+}
+
+.wut-source-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.wut-verified {
+  flex: none;
+  color: rgba(123, 131, 125, 0.65);
+  font-size: 7.5px;
+}
+
+.wut-source-inline {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+
+.wut-source-inline .wut-text-button em {
+  margin-left: 3px;
+  padding: 1px 4px;
+  border-radius: 3px;
+  color: #806430;
+  background: rgba(200, 169, 106, 0.13);
+  font-size: 6.5px;
+  font-style: normal;
+}
+
+/* ---------- College layout ---------- */
+
+.wut-college-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(275px, 0.72fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.wut-college-main {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.wut-college-side {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.wut-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(251, 248, 242, 0.72);
+}
+
+.wut-filter {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+}
+
+.wut-filter > span {
+  flex: none;
+  color: var(--muted);
+  font-size: 8.5px;
+}
+
+.wut-picker-trigger {
+  display: flex;
+  max-width: 320px;
+  height: 32px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  color: var(--ink-soft);
+  background: #fffdf8;
+  font-size: 10px;
+  text-align: left;
+}
+
+.wut-picker-trigger:hover {
+  border-color: rgba(200, 169, 106, 0.4);
+}
+
+.wut-picker-trigger svg {
+  flex: none;
+  color: var(--gold-deep);
+}
+
+.wut-filter select {
+  max-width: 280px;
+  height: 29px;
+  padding: 0 25px 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  outline: none;
+  color: var(--ink-soft);
+  background-color: #fffdf8;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:
+    calc(100% - 12px) 13px,
+    calc(100% - 8px) 13px;
+  background-repeat: no-repeat;
+  background-size:
+    4px 4px,
+    4px 4px;
+  font-size: 9.5px;
+}
+
+.wut-year-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.wut-year-chips button {
+  height: 26px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 8px;
+}
+
+.wut-year-chips button:hover {
+  color: var(--ink);
+  background: rgba(27, 42, 35, 0.04);
+}
+
+.wut-year-chips button.active {
+  border-color: rgba(200, 169, 106, 0.26);
+  color: var(--gold-deep);
+  background: rgba(243, 234, 214, 0.55);
+}
+
+.wut-note-bar {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  color: var(--muted);
+  background: rgba(27, 42, 35, 0.035);
+}
+
+.wut-note-bar svg {
+  flex: none;
+  margin-top: 1px;
+  color: var(--gold-deep);
+}
+
+.wut-note-bar span {
+  flex: 1;
+  font-size: 8.5px;
+  line-height: 1.65;
+}
+
+.wut-note-bar button {
+  flex: none;
+  padding: 0;
+  border: none;
+  color: var(--ink-soft);
+  background: none;
+  font-size: 8px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.wut-loading {
+  display: flex;
+  min-height: 180px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 9.5px;
+}
+
+/* ---------- Rule card ---------- */
+
+.wut-quota-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  overflow: hidden;
+  margin-top: 17px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: rgba(255, 253, 248, 0.55);
+}
+
+.wut-quota-strip > div {
+  padding: 11px 13px;
+  border-right: 1px solid var(--line);
+}
+
+.wut-quota-strip > div:last-child {
+  border-right: none;
+}
+
+.wut-quota-strip span {
+  display: block;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.wut-quota-strip strong {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.wut-quota-strip em {
+  display: block;
+  margin-top: 2px;
+  color: rgba(123, 131, 125, 0.65);
+  font-size: 7.5px;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.wut-quota-strip.policy {
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 15px;
+}
+
+.wut-quota-strip.policy strong {
+  font-size: 20px;
+}
+
+.wut-rule-columns,
+.wut-policy-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 25px;
+  margin-top: 19px;
+}
+
+.wut-rule-columns h3,
+.wut-policy-columns h3 {
+  margin-bottom: 8px;
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.wut-check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wut-check-list li {
+  position: relative;
+  padding-left: 12px;
+  color: var(--muted-deep);
+  font-size: 8.5px;
+  line-height: 1.68;
+}
+
+.wut-check-list li::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 1px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--gold-deep);
+  opacity: 0.7;
+}
+
+.wut-quota-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wut-quota-list > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1px 10px;
+  padding: 7px 9px;
+  border: 1px solid rgba(27, 42, 35, 0.06);
+  border-radius: 6px;
+  background: rgba(255, 253, 248, 0.5);
+}
+
+.wut-quota-list span {
+  color: var(--ink-soft);
+  font-size: 8.5px;
+}
+
+.wut-quota-list strong {
+  color: var(--gold-deep);
+  font-size: 8px;
+  font-weight: 500;
+}
+
+.wut-quota-list em {
+  grid-column: 1 / -1;
+  color: rgba(123, 131, 125, 0.7);
+  font-size: 7.5px;
+  font-style: normal;
+}
+
+.wut-card-note {
+  margin-top: 13px;
+  padding: 8px 10px;
+  border-left: 2px solid rgba(200, 169, 106, 0.35);
+  color: rgba(123, 131, 125, 0.8);
+  background: rgba(243, 234, 214, 0.2);
+  font-size: 8px;
+  line-height: 1.65;
+}
+
+/* ---------- Data cards / tables ---------- */
+
+.wut-card-intro {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.72;
+}
+
+.wut-table-wrap {
+  overflow-x: auto;
+  margin-top: 13px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+
+.wut-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.5px;
+}
+
+.wut-table th {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  background: rgba(27, 42, 35, 0.03);
+  font-size: 7.5px;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.wut-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid rgba(27, 42, 35, 0.06);
+  color: var(--muted-deep);
+}
+
+.wut-table tr:last-child td {
+  border-bottom: none;
+}
+
+.wut-category {
+  display: inline-flex;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 7.5px;
+}
+
+.wut-category.is-a {
+  color: #3f6a51;
+  background: rgba(76, 121, 91, 0.1);
+}
+
+.wut-category.is-b {
+  color: #806430;
+  background: rgba(200, 169, 106, 0.15);
+}
+
+.wut-score {
+  color: var(--ink) !important;
+  font-family: var(--serif);
+  font-size: 14px;
+}
+
+.wut-table-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 0;
+  border: none;
+  color: var(--gold-deep);
+  background: none;
+  font-size: 7.5px;
+}
+
+.wut-table-source:hover {
+  text-decoration: underline;
+}
+
+.wut-empty {
+  display: flex;
+  min-height: 150px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 25px 22px;
+  border: 1px dashed rgba(27, 42, 35, 0.13);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.wut-empty-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 3px;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--gold-deep);
+  background: rgba(200, 169, 106, 0.11);
+}
+
+.wut-empty strong {
+  color: var(--ink-soft);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.wut-empty p {
+  max-width: 430px;
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.75;
+}
+
+.wut-empty .wut-text-button {
+  margin-top: 4px;
+}
+
+.wut-source-section {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(251, 248, 242, 0.55);
+}
+
+.wut-source-section h2 {
+  font-size: 18px;
+}
+
+.wut-source-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.wut-source-list .wut-source-link {
+  padding-bottom: 7px;
+  border-bottom: 1px solid rgba(27, 42, 35, 0.05);
+}
+
+.wut-source-list .wut-source-link:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* ---------- Destination samples ---------- */
+
+.wut-destination-mini-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.wut-destination-mini {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 10px;
+  border: 1px solid rgba(27, 42, 35, 0.07);
+  border-radius: 8px;
+  color: var(--ink-soft);
+  background: rgba(255, 253, 248, 0.6);
+  text-align: left;
+}
+
+.wut-destination-mini:hover {
+  border-color: rgba(200, 169, 106, 0.28);
+}
+
+.wut-destination-mini span {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wut-destination-mini strong {
+  overflow: hidden;
+  font-size: 8.5px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wut-destination-mini em {
+  color: var(--muted);
+  font-size: 7.5px;
+  font-style: normal;
+}
+
+.wut-destination-mini svg {
+  flex: none;
+  color: var(--gold-deep);
+}
+
+.wut-destination-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.wut-destination-card {
+  display: flex;
+  min-height: 170px;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  color: var(--ink);
+  background: rgba(255, 253, 248, 0.55);
+  text-align: left;
+  transition:
+    border-color 0.16s ease,
+    transform 0.16s ease;
+}
+
+.wut-destination-card:hover {
+  border-color: rgba(200, 169, 106, 0.3);
+  transform: translateY(-2px);
+}
+
+.wut-destination-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.wut-destination-card h3 {
+  margin-top: 11px;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.wut-destination-card > p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.7;
+}
+
+.wut-destination-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 10px;
+  color: rgba(123, 131, 125, 0.75);
+  font-size: 7.5px;
+}
+
+.wut-destination-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 10px;
+  color: var(--gold-deep);
+  font-size: 8px;
+}
+
+/* ---------- Profile / side cards ---------- */
+
+.wut-profile-card {
+  padding: 19px;
+}
+
+.wut-profile-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.wut-profile-avatar {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  place-items: center;
+  border-radius: 9px;
+  color: var(--gold-deep);
+  background: rgba(200, 169, 106, 0.13);
+}
+
+.wut-profile-card-head h2 {
+  overflow: hidden;
+  margin-top: 3px;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wut-profile-card-head .wut-text-button {
+  margin-left: auto;
+}
+
+.wut-profile-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 15px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.wut-profile-facts > div {
+  display: grid;
+  grid-template-columns: 55px minmax(0, 1fr);
+  gap: 8px;
+}
+
+.wut-profile-facts span {
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.wut-profile-facts strong {
+  overflow: hidden;
+  color: var(--ink-soft);
+  font-size: 8.5px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wut-profile-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 7px 8px;
+  border-radius: 6px;
+  color: #8f6542;
+  background: rgba(178, 106, 46, 0.08);
+  font-size: 7.5px;
+}
+
+.wut-profile-status.is-ready {
+  color: #3f6a51;
+  background: rgba(76, 121, 91, 0.08);
+}
+
+.wut-profile-status span {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.wut-profile-status button {
+  flex: none;
+  padding: 0;
+  border: none;
+  color: inherit;
+  background: none;
+  font-size: 7.5px;
+  text-decoration: underline;
+}
+
+.wut-legend-card {
+  padding: 18px 19px;
+}
+
+.wut-legend-card h2 {
+  margin: 4px 0 10px;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.wut-legend-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 7px 0;
+  border-top: 1px solid rgba(27, 42, 35, 0.06);
+}
+
+.wut-legend-row p {
+  color: var(--muted);
+  font-size: 8px;
+  line-height: 1.65;
+}
+
+.wut-legend-card > p {
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.75;
+}
+
+.wut-ai-card {
+  padding: 18px 19px;
+  border-color: rgba(200, 169, 106, 0.19);
+  background:
+    radial-gradient(260px 160px at 100% 0%, rgba(200, 169, 106, 0.15), transparent 70%),
+    var(--forest);
+  color: #f4edde;
+}
+
+.wut-ai-icon {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  margin-bottom: 10px;
+  place-items: center;
+  border: 1px solid rgba(200, 169, 106, 0.24);
+  border-radius: 9px;
+  color: var(--gold);
+  background: rgba(200, 169, 106, 0.08);
+}
+
+.wut-ai-card .section-kicker {
+  color: rgba(200, 169, 106, 0.65);
+}
+
+.wut-ai-card h2 {
+  margin-top: 4px;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.wut-ai-card p {
+  margin: 6px 0 13px;
+  color: rgba(244, 237, 222, 0.42);
+  font-size: 8.5px;
+  line-height: 1.7;
+}
+
+.wut-ai-card .btn-primary {
+  color: var(--forest);
+  background: var(--gold);
+}
+
+/* ---------- Policy ---------- */
+
+.wut-policy-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.wut-policy-gap {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 11px 13px;
+  border: 1px solid rgba(200, 169, 106, 0.18);
+  border-radius: 9px;
+  color: var(--muted-deep);
+  background: rgba(243, 234, 214, 0.28);
+}
+
+.wut-policy-gap svg {
+  flex: none;
+  margin-top: 1px;
+  color: var(--gold-deep);
+}
+
+.wut-policy-gap p {
+  font-size: 8.5px;
+  line-height: 1.7;
+}
+
+.wut-policy-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.wut-policy-head h2 {
+  margin-top: 4px;
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.wut-policy-categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.wut-policy-categories > div {
+  padding: 10px 12px;
+  border: 1px solid rgba(27, 42, 35, 0.07);
+  border-radius: 8px;
+  background: rgba(255, 253, 248, 0.55);
+}
+
+.wut-policy-categories strong {
+  color: var(--ink-soft);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.wut-policy-categories p {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 8px;
+  line-height: 1.65;
+}
+
+.wut-policy-columns {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* ---------- Competitions ---------- */
+
+.wut-competition-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(260px, 0.68fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.wut-competition-side {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.wut-competition-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.wut-level-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.wut-level-pills button {
+  display: inline-flex;
+  height: 28px;
+  align-items: center;
+  gap: 5px;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 8.5px;
+}
+
+.wut-level-pills button span {
+  color: rgba(123, 131, 125, 0.6);
+  font-size: 7px;
+}
+
+.wut-level-pills button.active {
+  border-color: var(--forest);
+  color: #f8f2e6;
+  background: var(--forest);
+}
+
+.wut-level-pills button.active span {
+  color: rgba(248, 242, 230, 0.5);
+}
+
+.wut-search {
+  display: flex;
+  width: 185px;
+  height: 29px;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #fffdf8;
+}
+
+.wut-search svg {
+  flex: none;
+  color: var(--muted);
+}
+
+.wut-search input {
+  min-width: 0;
+  flex: 1;
+  border: none;
+  outline: none;
+  background: none;
+  font-size: 8.5px;
+}
+
+.wut-competition-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.wut-competition-row {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 156px 22px;
+  gap: 10px;
+  align-items: center;
+  min-height: 48px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(27, 42, 35, 0.06);
+}
+
+.wut-competition-row:last-child {
+  border-bottom: none;
+}
+
+.wut-level {
+  display: inline-grid;
+  width: 29px;
+  height: 21px;
+  place-items: center;
+  border-radius: 4px;
+  font-size: 7px;
+  font-weight: 600;
+}
+
+.wut-level.is-a1 {
+  color: #7f3326;
+  background: rgba(167, 71, 59, 0.11);
+}
+
+.wut-level.is-a2 {
+  color: #315680;
+  background: rgba(53, 92, 154, 0.1);
+}
+
+.wut-level.is-a3 {
+  color: #496640;
+  background: rgba(79, 112, 67, 0.1);
+}
+
+.wut-competition-name {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wut-competition-name strong {
+  color: var(--ink-soft);
+  font-size: 8.5px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.wut-competition-name em {
+  color: var(--muted);
+  font-size: 7.5px;
+  font-style: normal;
+}
+
+.wut-competition-dates {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted-deep);
+  font-size: 7.5px;
+}
+
+.wut-competition-dates svg {
+  flex: none;
+  color: var(--gold-deep);
+}
+
+.wut-competition-dates .is-muted {
+  color: rgba(123, 131, 125, 0.55);
+}
+
+.wut-icon-link {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border: none;
+  border-radius: 5px;
+  color: var(--gold-deep);
+  background: rgba(200, 169, 106, 0.1);
+}
+
+.wut-icon-link:hover {
+  background: rgba(200, 169, 106, 0.2);
+}
+
+.wut-icon-placeholder {
+  color: rgba(123, 131, 125, 0.3);
+  font-size: 9px;
+  text-align: center;
+}
+
+.wut-scoring-card .wut-source-link {
+  margin-top: 12px;
+}
+
+.wut-scoring-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.wut-scoring-list > div {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 1px 8px;
+  padding: 7px 0;
+  border-top: 1px solid rgba(27, 42, 35, 0.06);
+}
+
+.wut-scoring-list span {
+  grid-row: 1 / 3;
+  color: var(--gold-deep);
+  font-size: 7.5px;
+  font-weight: 600;
+}
+
+.wut-scoring-list strong {
+  color: var(--ink-soft);
+  font-size: 8.5px;
+  font-weight: 500;
+}
+
+.wut-scoring-list p {
+  color: var(--muted);
+  font-size: 7.5px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1240px) {
+  .wut-college-layout,
+  .wut-competition-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .wut-college-side,
+  .wut-competition-side {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wut-profile-card {
+    grid-column: 1 / -1;
+  }
+
+  .wut-hero {
+    grid-template-columns: minmax(0, 1fr) 250px;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .wut-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .wut-hero-stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .wut-hero-stats > div {
+    border-right: 1px solid rgba(244, 237, 222, 0.08);
+    border-bottom: none;
+  }
+
+  .wut-hero-stats > div:nth-child(2n) {
+    border-right: 1px solid rgba(244, 237, 222, 0.08);
+  }
+
+  .wut-hero-stats > div:last-of-type {
+    border-right: none;
+  }
+
+  .wut-filter-bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .wut-rule-columns,
+  .wut-policy-columns,
+  .wut-policy-categories {
+    grid-template-columns: 1fr;
+  }
+
+  .wut-competition-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .wut-search {
+    width: 100%;
+  }
+
+  .wut-competition-row {
+    grid-template-columns: 34px minmax(0, 1fr) 22px;
+  }
+
+  .wut-competition-dates {
+    grid-column: 2;
+  }
+
+  .wut-icon-link,
+  .wut-icon-placeholder {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+
+  .wut-quota-strip.policy {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wut-quota-strip.policy > div {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .wut-destination-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   可读性调整：保研页信息密度高，统一放大正文和控件字号
+   ========================================================= */
+
+.wut-page .section-kicker {
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+}
+
+.wut-hero-kicker {
+  font-size: 9.5px;
+}
+
+.wut-hero-copy > p {
+  font-size: 12.5px;
+  line-height: 1.95;
+}
+
+.wut-hero-stats strong {
+  font-size: 28px;
+}
+
+.wut-hero-stats span {
+  font-size: 10px;
+}
+
+.wut-hero-stats p {
+  font-size: 9px;
+}
+
+.wut-hero-stats small {
+  font-size: 9.5px;
+  line-height: 1.6;
+}
+
+.wut-tabs button {
+  height: 48px;
+  gap: 8px;
+  padding: 0 16px;
+  font-size: 12px;
+}
+
+.wut-tabs-context {
+  font-size: 9.5px;
+}
+
+.wut-disclaimer p {
+  font-size: 10px;
+  line-height: 1.75;
+}
+
+.wut-filter > span {
+  font-size: 10.5px;
+}
+
+.wut-picker-trigger {
+  height: 36px;
+  max-width: 340px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+.wut-year-chips {
+  gap: 5px;
+}
+
+.wut-year-chips button {
+  height: 30px;
+  padding: 0 10px;
+  font-size: 10px;
+}
+
+.wut-note-bar span {
+  font-size: 10.5px;
+}
+
+.wut-note-bar button {
+  font-size: 10px;
+}
+
+.wut-card-heading h2 {
+  font-size: 24px;
+}
+
+.wut-card-intro {
+  font-size: 10.5px;
+  line-height: 1.8;
+}
+
+.wut-check-list li {
+  font-size: 10.5px;
+  line-height: 1.8;
+}
+
+.wut-quota-strip span {
+  font-size: 9.5px;
+}
+
+.wut-quota-strip strong {
+  font-size: 24px;
+}
+
+.wut-quota-strip em {
+  font-size: 9px;
+}
+
+.wut-quota-list span {
+  font-size: 10px;
+}
+
+.wut-quota-list strong {
+  font-size: 9.5px;
+}
+
+.wut-quota-list em {
+  font-size: 9px;
+}
+
+.wut-card-note {
+  font-size: 9.5px;
+}
+
+.wut-source-badge,
+.wut-derived-badge,
+.wut-unofficial-badge,
+.wut-unknown {
+  font-size: 9px;
+}
+
+.wut-source-link {
+  font-size: 9.5px;
+}
+
+.wut-verified {
+  font-size: 9px;
+}
+
+.wut-text-button {
+  font-size: 10px;
+}
+
+.wut-table {
+  font-size: 10px;
+}
+
+.wut-table th {
+  font-size: 9px;
+}
+
+.wut-score {
+  font-size: 15px;
+}
+
+.wut-table-source {
+  font-size: 9px;
+}
+
+.wut-empty strong {
+  font-size: 11.5px;
+}
+
+.wut-empty p {
+  font-size: 10px;
+}
+
+.wut-destination-mini strong {
+  font-size: 10px;
+}
+
+.wut-destination-mini em {
+  font-size: 9px;
+}
+
+.wut-destination-card h3 {
+  font-size: 18px;
+}
+
+.wut-destination-card > p {
+  font-size: 10px;
+}
+
+.wut-destination-meta,
+.wut-destination-open {
+  font-size: 9px;
+}
+
+.wut-profile-card-head h2 {
+  font-size: 20px;
+}
+
+.wut-profile-facts span,
+.wut-profile-facts strong {
+  font-size: 10px;
+}
+
+.wut-profile-status {
+  font-size: 9.5px;
+}
+
+.wut-profile-status button {
+  font-size: 9.5px;
+}
+
+.wut-legend-card h2 {
+  font-size: 21px;
+}
+
+.wut-legend-row p,
+.wut-legend-card > p {
+  font-size: 10px;
+  line-height: 1.75;
+}
+
+.wut-ai-card h2 {
+  font-size: 21px;
+}
+
+.wut-ai-card p {
+  font-size: 10px;
+}
+
+.wut-policy-categories strong {
+  font-size: 10px;
+}
+
+.wut-policy-categories p {
+  font-size: 9.5px;
+}
+
+.wut-competition-name strong {
+  font-size: 10.5px;
+}
+
+.wut-competition-name em {
+  font-size: 9px;
+}
+
+.wut-competition-dates {
+  font-size: 9.5px;
+}
+
+.wut-level {
+  font-size: 8.5px;
+}
+
+.wut-level-pills button {
+  height: 32px;
+  padding: 0 11px;
+  font-size: 10px;
+}
+
+.wut-search input {
+  font-size: 10px;
+}
+
+.wut-scoring-list strong {
+  font-size: 10px;
+}
+
+.wut-scoring-list p {
+  font-size: 9px;
+}
+
+.wut-source-inline .wut-text-button em {
+  font-size: 7.5px;
+}
+
+/* =========================================================
+   竞赛筛选与竞赛日历
+   ========================================================= */
+
+.wut-calendar-jump {
+  display: inline-flex;
+  height: 34px;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  padding: 0 11px;
+  border: 1px solid rgba(200, 169, 106, 0.32);
+  border-radius: 8px;
+  color: var(--gold-deep);
+  background: rgba(243, 234, 214, 0.35);
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.wut-calendar-jump:hover {
+  border-color: rgba(200, 169, 106, 0.55);
+  background: rgba(243, 234, 214, 0.6);
+}
+
+.wut-card-tag-note {
+  margin-top: 6px;
+  padding: 7px 9px;
+  border-left: 2px solid rgba(200, 169, 106, 0.35);
+  color: var(--muted);
+  background: rgba(243, 234, 214, 0.18);
+  font-size: 9px;
+  line-height: 1.65;
+}
+
+.wut-competition-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 13px;
+  padding: 10px 11px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: rgba(251, 248, 242, 0.55);
+}
+
+.wut-filter-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.wut-filter-line > span {
+  width: 54px;
+  flex: none;
+  padding-top: 7px;
+  color: var(--muted);
+  font-size: 9.5px;
+}
+
+.wut-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.wut-filter-pills button {
+  height: 27px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--muted-deep);
+  background: transparent;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.wut-filter-pills button:hover {
+  color: var(--ink);
+  background: rgba(27, 42, 35, 0.05);
+}
+
+.wut-filter-pills button.active {
+  border-color: rgba(200, 169, 106, 0.35);
+  color: var(--gold-deep);
+  background: rgba(243, 234, 214, 0.55);
+}
+
+.wut-clear-filter {
+  margin-left: auto;
+  padding: 7px 2px 0;
+  border: none;
+  color: var(--muted);
+  background: none;
+  font-size: 9px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+.wut-competition-row {
+  grid-template-columns: 34px minmax(0, 1fr) 172px 106px;
+}
+
+.wut-competition-name p {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.5;
+}
+
+.wut-major-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 3px;
+}
+
+.wut-major-tags em {
+  padding: 1px 5px;
+  border-radius: 3px;
+  color: #806430;
+  background: rgba(200, 169, 106, 0.12);
+  font-size: 8px;
+  font-style: normal;
+}
+
+.wut-competition-dates em {
+  display: block;
+  width: 100%;
+  margin-top: 2px;
+  color: var(--gold-deep);
+  font-size: 8.5px;
+  font-style: normal;
+}
+
+.wut-competition-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.wut-calendar-toggle {
+  display: inline-flex;
+  height: 25px;
+  align-items: center;
+  gap: 3px;
+  padding: 0 6px;
+  border: 1px solid rgba(200, 169, 106, 0.28);
+  border-radius: 5px;
+  color: var(--gold-deep);
+  background: rgba(243, 234, 214, 0.28);
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.wut-calendar-toggle:hover {
+  border-color: rgba(200, 169, 106, 0.5);
+}
+
+.wut-calendar-toggle.is-added {
+  color: #3f6a51;
+  border-color: rgba(76, 121, 91, 0.25);
+  background: rgba(76, 121, 91, 0.09);
+}
+
+.wut-calendar-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 17px;
+  align-items: start;
+}
+
+.wut-calendar-main,
+.wut-calendar-day-card,
+.wut-calendar-pending {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.wut-calendar-main {
+  padding: 20px;
+}
+
+.wut-calendar-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.wut-calendar-heading h2 {
+  margin-top: 3px;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.wut-calendar-nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.wut-calendar-nav button {
+  display: inline-flex;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--muted-deep);
+  background: #fffdf8;
+  font-size: 9px;
+}
+
+.wut-calendar-nav button:hover {
+  border-color: rgba(200, 169, 106, 0.42);
+  color: var(--ink);
+}
+
+.wut-calendar-nav button.is-today {
+  padding: 0 10px;
+}
+
+.wut-calendar-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 12px 0 14px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  color: var(--muted);
+  background: rgba(27, 42, 35, 0.035);
+  font-size: 9px;
+}
+
+.wut-calendar-summary span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.wut-calendar-summary svg {
+  color: var(--gold-deep);
+}
+
+.wut-calendar-weekdays,
+.wut-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.wut-calendar-weekdays span {
+  padding: 0 0 7px;
+  color: var(--muted);
+  font-size: 9px;
+  text-align: center;
+}
+
+.wut-calendar-grid {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--line);
+  gap: 1px;
+}
+
+.wut-calendar-cell {
+  display: flex;
+  min-height: 96px;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+  border: none;
+  color: var(--ink-soft);
+  background: #fffdf8;
+  text-align: left;
+}
+
+.wut-calendar-cell:hover {
+  background: #fffaf0;
+}
+
+.wut-calendar-cell.is-outside {
+  color: rgba(123, 131, 125, 0.35);
+  background: rgba(251, 248, 242, 0.65);
+}
+
+.wut-calendar-cell.is-today .wut-calendar-day {
+  display: inline-grid;
+  width: 21px;
+  height: 21px;
+  place-items: center;
+  border-radius: 50%;
+  color: #fffdf8;
+  background: var(--forest);
+}
+
+.wut-calendar-cell.is-selected {
+  box-shadow: inset 0 0 0 2px rgba(200, 169, 106, 0.72);
+}
+
+.wut-calendar-day {
+  color: var(--ink-soft);
+  font-family: var(--serif);
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.wut-calendar-events {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wut-calendar-events em {
+  display: block;
+  overflow: hidden;
+  padding: 2px 3px;
+  border-radius: 3px;
+  color: #806430;
+  background: rgba(200, 169, 106, 0.13);
+  font-size: 8px;
+  font-style: normal;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wut-calendar-events em.is-contest {
+  color: #3f6a51;
+  background: rgba(76, 121, 91, 0.1);
+}
+
+.wut-calendar-events em.is-more {
+  color: var(--muted);
+  background: transparent;
+}
+
+.wut-calendar-hint {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.65;
+}
+
+.wut-calendar-side {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.wut-calendar-day-card,
+.wut-calendar-pending {
+  padding: 17px;
+}
+
+.wut-calendar-count {
+  flex: none;
+  padding: 3px 7px;
+  border-radius: 99px;
+  color: var(--gold-deep);
+  background: rgba(200, 169, 106, 0.13);
+  font-size: 8px;
+}
+
+.wut-calendar-event-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+}
+
+.wut-calendar-event {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(27, 42, 35, 0.06);
+}
+
+.wut-calendar-event > div {
+  min-width: 0;
+}
+
+.wut-calendar-event strong {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 9.5px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.wut-calendar-event em {
+  display: block;
+  margin-top: 2px;
+  color: var(--gold-deep);
+  font-size: 8.5px;
+  font-style: normal;
+}
+
+.wut-calendar-event p {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 8px;
+  line-height: 1.55;
+}
+
+.wut-calendar-event-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 4px;
+}
+
+.wut-calendar-event-actions .wut-text-button {
+  font-size: 8px;
+}
+
+.wut-calendar-empty-day {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.7;
+}
+
+.wut-pending-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 7px;
+}
+
+.wut-pending-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(27, 42, 35, 0.06);
+}
+
+.wut-pending-row > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.wut-pending-row strong {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.wut-pending-row em {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 8px;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.wut-pending-row .wut-text-button {
+  font-size: 8px;
+}
+
+.wut-calendar-add {
+  justify-content: center;
+  width: 100%;
+}
+
+@media (max-width: 1240px) {
+  .wut-calendar-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .wut-calendar-side {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wut-calendar-add {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 1120px) {
+  .wut-competition-row {
+    grid-template-columns: 34px minmax(0, 1fr) 106px;
+  }
+
+  .wut-competition-dates {
+    grid-column: 2;
+  }
+
+  .wut-competition-actions {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+}
+
+@media (max-width: 760px) {
+  .wut-calendar-side {
+    grid-template-columns: 1fr;
+  }
+
+  .wut-calendar-main {
+    padding: 13px;
+  }
+
+  .wut-calendar-cell {
+    min-height: 72px;
+    padding: 4px;
+  }
+
+  .wut-calendar-events em {
+    font-size: 7px;
+  }
+
+  .wut-competition-row {
+    grid-template-columns: 34px minmax(0, 1fr);
+  }
+
+  .wut-competition-dates,
+  .wut-competition-actions {
+    grid-column: 2;
+  }
+
+  .wut-competition-actions {
+    justify-content: flex-start;
+  }
+
+  .wut-filter-line {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .wut-filter-line > span {
+    width: auto;
+    padding-top: 0;
+  }
+}

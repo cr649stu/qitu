@@ -1,0 +1,44 @@
+.sidebar-core-link {
+  margin-bottom: 2px;
+  color: #f4e8d2;
+  background: rgba(200, 169, 106, 0.08);
+}
+
+.sidebar-core-link .sidebar-beta {
+  color: #e4c88f;
+  border-color: rgba(200, 169, 106, 0.34);
+  background: rgba(200, 169, 106, 0.09);
+}
+
+.agent-core-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 11px;
+  margin: 0 0 14px;
+  padding: 10px 16px;
+  border: 1px solid rgba(27, 42, 35, 0.1);
+  border-radius: 12px;
+  color: var(--ink-soft);
+  background: rgba(255, 253, 248, 0.68);
+  font-size: 11px;
+}
+
+.agent-core-flow span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.agent-core-flow b {
+  color: var(--gold-deep);
+  font-family: var(--serif);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.agent-core-flow > svg {
+  color: rgba(27, 42, 35, 0.26);
+}
