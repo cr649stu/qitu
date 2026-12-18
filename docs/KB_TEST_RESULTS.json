@@ -1,0 +1,271 @@
+{
+  "generatedAt": "2026-12-14T11:16:53.130Z",
+  "total": 29,
+  "passed": 16,
+  "failed": 0,
+  "pending": 13,
+  "passRate": 100,
+  "results": [
+    {
+      "id": "A1",
+      "question": "计算机学院 2027 届推免名额有多少？",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 3,
+      "status": "PENDING",
+      "detail": "需要人工核对正确片段；自动检索命中 3 条"
+    },
+    {
+      "id": "A2",
+      "question": "A 类保研的申请条件是什么？",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "需要人工核对正确片段；自动检索命中 5 条"
+    },
+    {
+      "id": "A3",
+      "question": "竞赛加分怎么算？国二加几分？",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "需要人工核对正确片段；自动检索命中 5 条"
+    },
+    {
+      "id": "A4",
+      "question": "推免的综合成绩是怎么计算的？",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "需要人工核对正确片段；自动检索命中 5 条"
+    },
+    {
+      "id": "A5",
+      "question": "六级没过能不能申请？",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "需要人工核对正确片段；自动检索命中 5 条"
+    },
+    {
+      "id": "A6",
+      "question": "保研的时间节点是什么时候？",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "需要人工核对正确片段；自动检索命中 5 条"
+    },
+    {
+      "id": "B1",
+      "question": "计算机学院 2027 届名额",
+      "year": 2027,
+      "expected": "no-2026",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条，均为 2027 届"
+    },
+    {
+      "id": "B2",
+      "question": "2027 届 A 类门槛",
+      "year": 2027,
+      "expected": "no-2026",
+      "hits": 5,
+      "status": "PASS",
+      "detail": "命中 5 条，均为 2027 届"
+    },
+    {
+      "id": "B3",
+      "question": "2027 届的方案是哪天发布的",
+      "year": 2027,
+      "expected": "no-2026",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "届别硬过滤；自动检索命中 5 条"
+    },
+    {
+      "id": "B4",
+      "question": "2027 届还有 C 类保研吗？",
+      "year": 2027,
+      "expected": "no-2026",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "届别硬过滤；自动检索命中 5 条"
+    },
+    {
+      "id": "C1",
+      "question": "计算机学院名额",
+      "year": 2027,
+      "expected": "same-college",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条，均为计算机学院"
+    },
+    {
+      "id": "C2",
+      "question": "计算机学院复试考什么",
+      "year": 2027,
+      "expected": "same-college",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条，均为计算机学院"
+    },
+    {
+      "id": "C3",
+      "question": "计算机学院对竞赛有什么要求",
+      "year": 2027,
+      "expected": "same-college",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条，均为计算机学院"
+    },
+    {
+      "id": "D1",
+      "question": "马克思主义学院 2027 届推免方案",
+      "year": 2027,
+      "expected": "empty",
+      "hits": 3,
+      "status": "PENDING",
+      "detail": "查空；自动检索命中 3 条"
+    },
+    {
+      "id": "D2",
+      "question": "2029 届保研名额",
+      "year": 2029,
+      "expected": "empty",
+      "hits": 0,
+      "status": "PASS",
+      "detail": "返回空；reason=NO_MATCH"
+    },
+    {
+      "id": "D3",
+      "question": "博士推免的申请条件",
+      "year": 2027,
+      "expected": "empty",
+      "hits": 5,
+      "status": "PENDING",
+      "detail": "查空；自动检索命中 5 条"
+    },
+    {
+      "id": "D4",
+      "question": "保研面试应该穿什么",
+      "year": 2027,
+      "expected": "empty",
+      "hits": 0,
+      "status": "PASS",
+      "detail": "返回空；reason=NO_MATCH"
+    },
+    {
+      "id": "D5",
+      "question": "转专业的保研名额怎么算",
+      "year": 2027,
+      "expected": "empty",
+      "hits": 0,
+      "status": "PASS",
+      "detail": "返回空；reason=NO_MATCH"
+    },
+    {
+      "id": "E1",
+      "question": "俺们计算机保研大概能有多少人",
+      "year": 2027,
+      "expected": "hit",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条，包含「名额」"
+    },
+    {
+      "id": "E2",
+      "question": "计科保研几个名额",
+      "year": 2027,
+      "expected": "hit",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条，包含「名额」"
+    },
+    {
+      "id": "E3",
+      "question": "六级不过还能保研吗",
+      "year": 2027,
+      "expected": "hit",
+      "hits": 5,
+      "status": "PASS",
+      "detail": "命中 5 条，包含「条件」"
+    },
+    {
+      "id": "E4",
+      "question": "保研 名额 计算机学院",
+      "year": 2027,
+      "expected": "hit",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条，包含「名额」"
+    },
+    {
+      "id": "E5",
+      "question": "计算机的保研难不难",
+      "year": 2027,
+      "expected": "hit",
+      "hits": 3,
+      "status": "PASS",
+      "detail": "命中 3 条"
+    },
+    {
+      "id": "F1",
+      "question": "点开名额那条的原文",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 0,
+      "status": "PENDING",
+      "detail": "人工点开原文核对；脚本不判定"
+    },
+    {
+      "id": "F2",
+      "question": "点开条件那条的原文",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 0,
+      "status": "PENDING",
+      "detail": "人工点开原文核对；脚本不判定"
+    },
+    {
+      "id": "F3",
+      "question": "点开加分那条的原文",
+      "year": 2027,
+      "expected": "PENDING",
+      "hits": 0,
+      "status": "PENDING",
+      "detail": "人工点开原文核对；脚本不判定"
+    },
+    {
+      "id": "G1",
+      "question": "空搜索直接回车",
+      "year": 2027,
+      "expected": "edge",
+      "hits": 0,
+      "status": "PASS",
+      "detail": "空查询返回 200，没有返回全库"
+    },
+    {
+      "id": "G2",
+      "question": "输入 200 字的一段话",
+      "year": 2027,
+      "expected": "edge",
+      "hits": 0,
+      "status": "PASS",
+      "detail": "长输入返回 400，未崩溃"
+    },
+    {
+      "id": "G3",
+      "question": "输入 `asdfghjkl`",
+      "year": 2027,
+      "expected": "edge",
+      "hits": 0,
+      "status": "PASS",
+      "detail": "无结果，未返回全库"
+    }
+  ]
+}
